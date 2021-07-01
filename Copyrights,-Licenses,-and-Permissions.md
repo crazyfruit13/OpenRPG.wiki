@@ -2,7 +2,7 @@ Material provided by Arktech Consulting Group, LLC. may or may not be available 
 
 The following "Open Game License" covers most of the material on this website. Excluded material includes anything designated as "Product Identity" by Arktech Consulting Group, LLC. or individual companies or authors posting the material. For more information, see "Open Game Content," below.
 
-Appendix I: Open Game License Version 1.0a
+## Appendix I: Open Game License Version 1.0a
 
 The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc ("Wizards"). All Rights Reserved.
 
@@ -40,9 +40,9 @@ Open Game License v 1.0 Copyright 2000, Wizards of the Coast, Inc.
 
 OpenRPG Copyright 2021, Arktech Consulting Group, LLC.; Authors Jonathan Matson, Graham Pannier, and Seth Kuntz with additional material by Doug Holden, Noah Makowsky, Jacob Renkert, and Katerine Boone.
 
-Additional Materials available on OpenRPG.ml Copyright 2021 or as otherwise noted by individual authors or companies as indicated in the articles, posts, comments, blogs, podcasts, files, and other material made available through OpenRPG.ml.
+Additional Materials are available on OpenRPG.ml Copyright 2021 or as otherwise noted by individual authors or companies as indicated in the articles, posts, comments, blogs, podcasts, files, and other material made available through OpenRPG.ml.
 
-Open Game Content
+## Open Game Content
  
 
 This website is published under version 1.0a of the Open Game License (OGL).
@@ -54,3 +54,22 @@ Arktech Consulting Group, LLC. will make as much OpenRPG material available as "
 If you do use any Open Game Content material from this website in other OGL works, please reference this website, including its URL (http://openrpg.ml), as the source of material within the text of your work. At a minimum, please include the following:
 
 About OpenRPG: The OpenRPG game system is copyrighted ©2021 by Arktech Consulting Group, LLC. and is available for use under the Open Game License. See the openrpg.ml website for more information.
+
+If you do use any Open Game Content material from this website in other OGL works, please reference this website, including its URL (http://openrpg.ml), as the source of material within the text of your work. At a minimum, please include the following:
+
+> About OpenRPG: The OpenRPG game system is copyrighted ©2021 by Arktech Consulting Group, LLC. and is available for use under the Open Game License. See the openrpg.ml website for more information.
+
+## Designation of Product Identity on This Website
+The following items are hereby designated as Product Identity in accordance with section 1(e) of the Open Game License, Version 1.0a:
+
+* Any and all OpenRPG and Arktech Consulting Group, LLC. logos and identifying marks and trade dress, including the OpenRPG "NAMEHERE" logo, and the Arktech Consulting Group, LLC. "Lighthouse" logo.
+* Product and product line names including but not limited to OpenRPG Systems Reference Document
+* Any elements of any proprietary Arktech Consulting Group, LLC. settings (namely Rosenhall, Draw The Long Bow, Tides of Chaos, and Cracking The Codex), including but not limited to capitalized names, organization names, characters, gadgets, historic events, and organizations; any and all stories, storylines, plots, thematic elements, documents within the game worlds, quotes from characters or documents, and dialogue
+
+All artwork, logos, symbols, designs, depictions, illustrations, maps and cartography, likenesses, and other graphics, unless specifically identified as Open Game Content
+The content of forum posts unless specifically identified as Open Game Content
+The above Product Identity is not Open Game Content.
+
+## Designation of Open Game Content on This Website
+Subject to the Product Identity designation above, any rules and mechanical data not specifically flagged as Product Identity is designated as Open Game Content.
+
