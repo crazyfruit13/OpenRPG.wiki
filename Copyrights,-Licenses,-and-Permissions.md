@@ -53,10 +53,6 @@ Arktech Consulting Group, LLC. will make as much OpenRPG material available as "
 
 If you do use any Open Game Content material from this website in other OGL works, please reference this website, including its URL (http://openrpg.ml), as the source of material within the text of your work. At a minimum, please include the following:
 
-About OpenRPG: The OpenRPG game system is copyrighted ©2021 by Arktech Consulting Group, LLC. and is available for use under the Open Game License. See the openrpg.ml website for more information.
-
-If you do use any Open Game Content material from this website in other OGL works, please reference this website, including its URL (http://openrpg.ml), as the source of material within the text of your work. At a minimum, please include the following:
-
 > About OpenRPG: The OpenRPG game system is copyrighted ©2021 by Arktech Consulting Group, LLC. and is available for use under the Open Game License. See the openrpg.ml website for more information.
 
 ## Designation of Product Identity on This Website
